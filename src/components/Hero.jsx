@@ -58,7 +58,7 @@ export default function Hero() {
             <div className="portrait-placeholder" role="img" aria-label="Pooja Chougala initials">PC</div>
           ) : (
             <img
-              src="/images/pooja-profile.jpg"
+              src={`${import.meta.env.BASE_URL}images/pooja-profile.jpg`}
               alt="Pooja Chougala"
               onError={() => setImageFailed(true)}
             />
