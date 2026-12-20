@@ -30,7 +30,7 @@ export default function Hero() {
           </a>
           <a
             className="button button-secondary"
-            href="/resume/pooja-resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume/pooja-resume.pdf`}
             download
             title="Place your PDF at public/resume/pooja-resume.pdf"
           >
